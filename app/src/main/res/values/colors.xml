@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_bg">#F6F7FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="brand">#2E6BFF</color>
+    <color name="danger">#E5484D</color>
+    <color name="ok">#22A06B</color>
+    <color name="idle">#9AA0A6</color>
+    <color name="text_main">#111318</color>
+    <color name="text_sub">#6B7280</color>
+    <color name="line">#E7EAF0</color>
+    <color name="chip_bg">#F3F5F9</color>
+</resources>

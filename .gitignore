@@ -1,0 +1,21 @@
+# Gradle / Android
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# 签名文件永远不要提交
+*.jks
+*.keystore
+keystore/
+
+# 打包产物
+*.apk
+*.aab
+dist/
